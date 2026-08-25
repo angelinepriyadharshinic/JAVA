@@ -1,0 +1,25 @@
+public class Main
+{
+    public static void main(String[] args)
+    {
+        int[]a={8,10,4,15,12,18,20};
+        int GCD=a[0];
+        for (int i=1;i<7;i++)
+        {
+            GCD=san(GCD,a[i]);
+        }
+        System.out.println("The GCD is"+GCD);
+public static int san(int a, int b)
+{
+    int big = Math.max(a, b);
+    int small = Math.min(a, b);
+
+    while (small != 0)
+    {
+        int rem = big % small;
+        big = small;
+        small = rem;
+    }
+
+    return big;
+}
