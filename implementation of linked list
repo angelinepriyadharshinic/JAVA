@@ -1,0 +1,51 @@
+
+class Node
+ {
+    int data;
+    Node next;
+    Node(int val) 
+    {
+        data = val;
+        next = null;
+    }
+}
+class LinkedList 
+{
+    Node head;
+    LinkedList() {
+        head = null;
+    }
+    public void insert(int val) 
+    {
+        Node newnode = new Node(val);
+        if (head == null)
+         {
+            head = newnode;
+        } else 
+        {
+            newnode.next = head;
+            head = newnode;
+        }
+    }
+    public void display()
+     {
+        Node temp = head;
+        while (temp!= null)
+         {
+            System.out.print(temp.data + " ----> ");
+            temp = temp.next;
+        }
+        System.out.println("null");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        LinkedList q = new LinkedList();
+        q.insert(100);
+        q.insert(200);
+        q.insert(300);
+        q.insert(400);
+        q.display();
+    }
+}
+
