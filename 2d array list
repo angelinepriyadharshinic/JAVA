@@ -1,0 +1,35 @@
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<ArrayList<String>> Sist = new ArrayList<>();
+
+        ArrayList<String> cse = new ArrayList<>();
+        cse.add("100");
+        cse.add("Angel");
+        cse.add("Medavakkam");
+
+        ArrayList<String> ece = new ArrayList<>();
+        ece.add("99");
+        ece.add("Aparna");
+        ece.add("Porur");
+
+        ArrayList<String> it = new ArrayList<>();
+        it.add("85");
+        it.add("Akhi");
+        it.add("Ponmar");
+
+        Sist.add(cse);
+        Sist.add(ece);
+        Sist.add(it);
+
+        System.out.println(Sist);
+
+        System.out.printf("%-10s %-10s %-10s%n", "MARK", "NAME", "AREA");
+        System.out.println("****************************");
+
+        for (ArrayList<String> x : Sist) 
+        {
+            System.out.printf("%-10s %-10s %-10s%n",x.get(0), x.get(1), x.get(2));
+        }
+    }
+}
